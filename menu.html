@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-ko="메뉴판 | 09:30 카페" data-en="Menu | 09:30 Cafe">메뉴판 | 09:30 카페</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="topnav">
+    <a class="brand" href="index.html" data-ko="09:30 카페" data-en="09:30 Cafe">09:30 카페</a>
+    <div class="links">
+      <div class="nav-group">
+        <a class="nav-label" href="index.html#story">
+          <span data-ko="브랜드" data-en="Brand">브랜드</span>
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="index.html#story" data-ko="시작 이야기" data-en="Our Story">시작 이야기</a>
+          <a href="index.html#books" data-ko="만화책" data-en="Comics">만화책</a>
+          <a href="gallery.html" data-ko="갤러리" data-en="Gallery">갤러리</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a class="nav-label" href="menu.html">
+          <span data-ko="메뉴" data-en="Menu">메뉴</span>
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="index.html#menu" data-ko="대표 메뉴" data-en="Signature">대표 메뉴</a>
+          <a href="menu.html" data-ko="전체 메뉴" data-en="Full Menu">전체 메뉴</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a class="nav-label" href="index.html#hours">
+          <span data-ko="이용안내" data-en="Info">이용안내</span>
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="index.html#hours" data-ko="영업시간" data-en="Hours">영업시간</a>
+        </div>
+      </div>
+      <a href="subscribe.html" data-ko="소식받기" data-en="Subscribe">소식받기</a>
+      <button class="lang-toggle" id="lang-toggle">EN</button>
+      <button class="theme-toggle" id="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+    </div>
+  </nav>
+
+  <div class="page-header">
+    <div class="wrap">
+      <a class="back-link" href="index.html" data-ko="← 첫 화면으로" data-en="← Back to Home">← 첫 화면으로</a>
+      <h1 data-ko="메뉴판" data-en="Menu">메뉴판</h1>
+      <p data-ko="한 잔, 한 조각에 담긴 이야기를 소개합니다" data-en="The story behind every cup and slice">한 잔, 한 조각에 담긴 이야기를 소개합니다</p>
+    </div>
+  </div>
+
+  <section class="menu">
+    <div class="wrap">
+      <span class="eyebrow">Signature</span>
+      <h2 data-ko="대표 메뉴" data-en="Signature Menu">대표 메뉴</h2>
+      <div class="signature-grid">
+        <div class="signature-card">
+          <div class="icon">
+            <svg width="48" height="48" viewBox="0 0 56 56" fill="none">
+              <path d="M14 22h22v14a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8V22z" fill="#D2D2D7"/>
+              <path d="M36 24h4a5 5 0 0 1 0 10h-4" stroke="#6E6E73" stroke-width="2.5" fill="none"/>
+            </svg>
+          </div>
+          <div class="content">
+            <div class="menu-name" data-ko="라벤더 허니 라떼" data-en="Lavender Honey Latte">라벤더 허니 라떼</div>
+            <div class="menu-price">6,500원</div>
+            <div class="story-text" data-ko="에스프레소에 라벤더 시럽과 꿀을 더한 음료입니다. 바쁜 하루 중간에 잠깐 숨을 돌리고 싶을 때 어울리는, 이 카페를 대표하는 시그니처 메뉴입니다." data-en="Espresso with lavender syrup and honey. Our signature drink for whenever you need a short breather in the middle of a busy day.">
+              에스프레소에 라벤더 시럽과 꿀을 더한 음료입니다. 바쁜 하루 중간에 잠깐
+              숨을 돌리고 싶을 때 어울리는, 이 카페를 대표하는 시그니처 메뉴입니다.
+            </div>
+          </div>
+        </div>
+
+        <div class="signature-card">
+          <div class="icon">
+            <svg width="48" height="48" viewBox="0 0 56 56" fill="none">
+              <path d="M10 38 L28 20 L46 38 Z" fill="#F5F5F7" stroke="#6E6E73" stroke-width="2"/>
+              <path d="M10 38h36v4a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4v-4z" fill="#D2D2D7"/>
+            </svg>
+          </div>
+          <div class="content">
+            <div class="menu-name" data-ko="얼그레이 파운드케이크" data-en="Earl Grey Pound Cake">얼그레이 파운드케이크</div>
+            <div class="menu-price">5,500원</div>
+            <div class="story-text" data-ko="너무 달지 않고 은은한 홍차 향이 나는 케이크로, 창가 자리에서 책을 읽으며 차분히 곁들이기 좋습니다. 허브차나 라벤더 허니 라떼와 잘 어울리는 조합입니다." data-en="Not too sweet, with a subtle black tea aroma — perfect alongside a book by the window. Pairs well with herbal tea or a lavender honey latte.">
+              너무 달지 않고 은은한 홍차 향이 나는 케이크로, 창가 자리에서 책을 읽으며
+              차분히 곁들이기 좋습니다. 허브차나 라벤더 허니 라떼와 잘 어울리는 조합입니다.
+            </div>
+          </div>
+        </div>
+
+        <div class="signature-card">
+          <div class="icon">
+            <svg width="48" height="48" viewBox="0 0 56 56" fill="none">
+              <ellipse cx="28" cy="34" rx="18" ry="12" fill="#F5F5F7" stroke="#6E6E73" stroke-width="2"/>
+              <path d="M16 28c2-8 8-14 12-14s10 6 12 14" stroke="#D2D2D7" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <div class="content">
+            <div class="menu-name" data-ko="수요일 브레드" data-en="Wednesday Bread">수요일 브레드</div>
+            <div class="menu-price">4,500원</div>
+            <div class="story-text" data-ko="매주 수요일에만 굽는 담백한 사워도우 브레드입니다. 한 주의 중간, 잠시 쉬어가고 싶은 날을 위한 특별한 빵입니다." data-en="A plain sourdough baked only on Wednesdays. A special bread for the day you need a pause in the middle of the week.">
+              매주 수요일에만 굽는 담백한 사워도우 브레드입니다. 한 주의 중간, 잠시
+              쉬어가고 싶은 날을 위한 특별한 빵입니다.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="wrap">
+      <span class="eyebrow">More</span>
+      <h2 data-ko="그 외 메뉴" data-en="More Items">그 외 메뉴</h2>
+      <div class="price-list">
+        <div class="price-row">
+          <span class="name" data-ko="아메리카노" data-en="Americano">아메리카노</span>
+          <span class="price">4,000원</span>
+        </div>
+        <div class="price-row">
+          <span class="name" data-ko="카페라떼" data-en="Caffè Latte">카페라떼</span>
+          <span class="price">4,500원</span>
+        </div>
+        <div class="price-row">
+          <span class="name" data-ko="허브차" data-en="Herbal Tea">허브차</span>
+          <span class="price">5,000원</span>
+        </div>
+        <div class="price-row">
+          <span class="name" data-ko="바닐라 빈 스콘" data-en="Vanilla Bean Scone">바닐라 빈 스콘</span>
+          <span class="price">4,500원</span>
+        </div>
+        <div class="price-row">
+          <span class="name" data-ko="크림치즈 베이글" data-en="Cream Cheese Bagel">크림치즈 베이글</span>
+          <span class="price">5,000원</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours">
+    <div class="wrap">
+      <span class="eyebrow">Recommend</span>
+      <h2 data-ko="사장님 추천 조합" data-en="Owner's Recommended Pairings">사장님 추천 조합</h2>
+      <div class="combo-grid">
+        <div class="combo-card">
+          <div class="combo-name" data-ko="허브차 + 얼그레이 파운드케이크" data-en="Herbal Tea + Earl Grey Pound Cake">허브차 + 얼그레이 파운드케이크</div>
+          <div class="combo-desc" data-ko="조용히 책 읽기 좋은 저녁을 위한 조합" data-en="A pairing for a quiet evening spent reading">조용히 책 읽기 좋은 저녁을 위한 조합</div>
+        </div>
+        <div class="combo-card">
+          <div class="combo-name" data-ko="라벤더 허니 라떼 + 수요일 브레드" data-en="Lavender Honey Latte + Wednesday Bread">라벤더 허니 라떼 + 수요일 브레드</div>
+          <div class="combo-desc" data-ko="한 주의 중간, 잠깐 쉬어가는 수요일을 위한 조합" data-en="A pairing for a Wednesday pause in the middle of your week">한 주의 중간, 잠깐 쉬어가는 수요일을 위한 조합</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer data-ko="09:30 카페 — 잠시 쉬어가세요" data-en="09:30 Cafe — Take a moment to rest">
+    09:30 카페 &mdash; 잠시 쉬어가세요
+  </footer>
+
+  <script src="theme.js"></script>
+  <script src="lang.js"></script>
+
+</body>
+</html>

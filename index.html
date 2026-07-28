@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-ko="09:30 카페" data-en="09:30 Cafe">09:30 카페</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="topnav">
+    <a class="brand" href="index.html" data-ko="09:30 카페" data-en="09:30 Cafe">09:30 카페</a>
+    <div class="links">
+      <div class="nav-group">
+        <a class="nav-label" href="index.html#story">
+          <span data-ko="브랜드" data-en="Brand">브랜드</span>
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="index.html#story" data-ko="시작 이야기" data-en="Our Story">시작 이야기</a>
+          <a href="index.html#books" data-ko="만화책" data-en="Comics">만화책</a>
+          <a href="gallery.html" data-ko="갤러리" data-en="Gallery">갤러리</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a class="nav-label" href="menu.html">
+          <span data-ko="메뉴" data-en="Menu">메뉴</span>
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="index.html#menu" data-ko="대표 메뉴" data-en="Signature">대표 메뉴</a>
+          <a href="menu.html" data-ko="전체 메뉴" data-en="Full Menu">전체 메뉴</a>
+        </div>
+      </div>
+      <div class="nav-group">
+        <a class="nav-label" href="index.html#hours">
+          <span data-ko="이용안내" data-en="Info">이용안내</span>
+          <svg class="caret" width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <div class="dropdown">
+          <a href="index.html#hours" data-ko="영업시간" data-en="Hours">영업시간</a>
+        </div>
+      </div>
+      <a href="subscribe.html" data-ko="소식받기" data-en="Subscribe">소식받기</a>
+      <button class="lang-toggle" id="lang-toggle">EN</button>
+      <button class="theme-toggle" id="theme-toggle" aria-label="다크 모드 전환">🌙</button>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="profile-placeholder">
+      <img src="https://images.unsplash.com/photo-1650097364104-eef0e54af0da?auto=format&fit=crop&w=200&q=80" alt="09:30 카페 라떼 아트">
+    </div>
+    <h1 data-ko="09:30 카페" data-en="09:30 Cafe">09:30 카페</h1>
+    <p data-ko="바쁜 하루 중, 잠시 쉬어가는 곳" data-en="A quiet pause in the middle of a busy day">바쁜 하루 중, 잠시 쉬어가는 곳</p>
+  </div>
+
+  <section class="story" id="story">
+    <div class="wrap">
+      <span class="eyebrow">Our Story</span>
+      <h2 data-ko="시작 이야기" data-en="Our Story">시작 이야기</h2>
+      <p data-ko="제 시간을 갖고 싶어서 카페를 열었습니다. 한가한 시간엔 책을 읽거나, SNS를 하거나, 게임을 합니다. 그래서인지 이 공간엔 늘 잔잔한 음악이 흐릅니다." data-en="I opened this cafe to have some time of my own. When it's quiet, I read, scroll through social media, or play games. Maybe that's why calm music is always playing here.">
+        제 시간을 갖고 싶어서 카페를 열었습니다.
+        한가한 시간엔 책을 읽거나, SNS를 하거나, 게임을 합니다.
+        그래서인지 이 공간엔 늘 잔잔한 음악이 흐릅니다.
+      </p>
+    </div>
+  </section>
+
+  <section class="books" id="books">
+    <div class="wrap">
+      <span class="eyebrow">Reading</span>
+      <h2 data-ko="만화책 한 권과 함께" data-en="A Comic to Go With It">만화책 한 권과 함께</h2>
+      <p class="books-intro" data-ko="카페 곳곳에 만화책이 있습니다. 자유롭게 꺼내 읽으세요." data-en="Comic books are tucked around the cafe. Feel free to pick one up and read.">카페 곳곳에 만화책이 있습니다. 자유롭게 꺼내 읽으세요.</p>
+
+      <div class="book-carousel">
+        <button class="carousel-btn prev" aria-label="이전 책">‹</button>
+        <div class="book-track">
+          <div class="book-card comic" style="background-color:#E4572E;">
+            <div class="comic-badge">Vol.01</div>
+            <div class="book-genre" data-ko="일상" data-en="Slice of Life">일상</div>
+            <div class="book-title comic-title" data-ko="봄날의 소리" data-en="Sound of Spring">봄날의 소리</div>
+            <div class="book-author" data-ko="글·그림 이하은" data-en="by Ha-eun Lee">글·그림 이하은</div>
+          </div>
+          <div class="book-card comic" style="background-color:#2E86AB;">
+            <div class="comic-badge">Vol.03</div>
+            <div class="book-genre" data-ko="추리" data-en="Mystery">추리</div>
+            <div class="book-title comic-title" data-ko="구름 위 탐정" data-en="Detective Above the Clouds">구름 위 탐정</div>
+            <div class="book-author" data-ko="글·그림 박서준" data-en="by Seo-jun Park">글·그림 박서준</div>
+          </div>
+          <div class="book-card comic" style="background-color:#5B3E8E;">
+            <div class="comic-badge">Vol.02</div>
+            <div class="book-genre" data-ko="판타지" data-en="Fantasy">판타지</div>
+            <div class="book-title comic-title" data-ko="별을 쫓는 소년" data-en="The Boy Who Chased Stars">별을 쫓는 소년</div>
+            <div class="book-author" data-ko="글·그림 정다혜" data-en="by Da-hye Jung">글·그림 정다혜</div>
+          </div>
+          <div class="book-card comic" style="background-color:#D6A80F;">
+            <div class="comic-badge">Vol.05</div>
+            <div class="book-genre" data-ko="액션" data-en="Action">액션</div>
+            <div class="book-title comic-title" data-ko="라이트닝 펀치" data-en="Lightning Punch">라이트닝 펀치</div>
+            <div class="book-author" data-ko="글·그림 최인우" data-en="by In-woo Choi">글·그림 최인우</div>
+          </div>
+          <div class="book-card comic" style="background-color:#C44569;">
+            <div class="comic-badge">Vol.01</div>
+            <div class="book-genre" data-ko="순정" data-en="Romance">순정</div>
+            <div class="book-title comic-title" data-ko="달빛 편지" data-en="Moonlight Letters">달빛 편지</div>
+            <div class="book-author" data-ko="글·그림 한소율" data-en="by So-yul Han">글·그림 한소율</div>
+          </div>
+          <div class="book-card comic" style="background-color:#1B998B;">
+            <div class="comic-badge">Vol.04</div>
+            <div class="book-genre" data-ko="SF" data-en="Sci-Fi">SF</div>
+            <div class="book-title comic-title" data-ko="우주정거장 미미" data-en="Space Station Mimi">우주정거장 미미</div>
+            <div class="book-author" data-ko="글·그림 강태오" data-en="by Tae-o Kang">글·그림 강태오</div>
+          </div>
+        </div>
+        <button class="carousel-btn next" aria-label="다음 책">›</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="wrap">
+      <span class="eyebrow">Signature</span>
+      <h2 data-ko="대표 메뉴" data-en="Signature Menu">대표 메뉴</h2>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <svg width="48" height="48" viewBox="0 0 56 56" fill="none" style="margin-left:auto;margin-right:auto;">
+            <path d="M14 22h22v14a8 8 0 0 1-8 8h-6a8 8 0 0 1-8-8V22z" fill="#D2D2D7"/>
+            <path d="M36 24h4a5 5 0 0 1 0 10h-4" stroke="#6E6E73" stroke-width="2.5" fill="none"/>
+          </svg>
+          <div class="menu-name" data-ko="라벤더 허니 라떼" data-en="Lavender Honey Latte">라벤더 허니 라떼</div>
+          <div class="menu-desc" data-ko="에스프레소에 라벤더 시럽과 꿀을 더한, 잠깐 숨을 돌리고 싶을 때 어울리는 시그니처 음료" data-en="Espresso with lavender syrup and honey — a signature drink for when you need a short breather">에스프레소에 라벤더 시럽과 꿀을 더한, 잠깐 숨을 돌리고 싶을 때 어울리는 시그니처 음료</div>
+          <div class="menu-price">6,500원</div>
+        </div>
+        <div class="menu-card">
+          <svg width="48" height="48" viewBox="0 0 56 56" fill="none" style="margin-left:auto;margin-right:auto;">
+            <path d="M10 38 L28 20 L46 38 Z" fill="#F5F5F7" stroke="#6E6E73" stroke-width="2"/>
+            <path d="M10 38h36v4a4 4 0 0 1-4 4H14a4 4 0 0 1-4-4v-4z" fill="#D2D2D7"/>
+          </svg>
+          <div class="menu-name" data-ko="얼그레이 파운드케이크" data-en="Earl Grey Pound Cake">얼그레이 파운드케이크</div>
+          <div class="menu-desc" data-ko="은은한 홍차 향의 담백한 케이크, 창가 자리에서 책과 함께 곁들이기 좋아요" data-en="A light cake with a subtle black tea aroma — pairs well with a book by the window">은은한 홍차 향의 담백한 케이크, 창가 자리에서 책과 함께 곁들이기 좋아요</div>
+          <div class="menu-price">5,500원</div>
+        </div>
+        <div class="menu-card">
+          <svg width="48" height="48" viewBox="0 0 56 56" fill="none" style="margin-left:auto;margin-right:auto;">
+            <ellipse cx="28" cy="34" rx="18" ry="12" fill="#F5F5F7" stroke="#6E6E73" stroke-width="2"/>
+            <path d="M16 28c2-8 8-14 12-14s10 6 12 14" stroke="#D2D2D7" stroke-width="2" fill="none"/>
+          </svg>
+          <div class="menu-name" data-ko="수요일 브레드" data-en="Wednesday Bread">수요일 브레드</div>
+          <div class="menu-desc" data-ko="매주 수요일에만 굽는 담백한 사워도우, 한 주의 중간을 쉬어가는 특별한 빵" data-en="A plain sourdough baked only on Wednesdays — a special bread for the middle of your week">매주 수요일에만 굽는 담백한 사워도우, 한 주의 중간을 쉬어가는 특별한 빵</div>
+          <div class="menu-price">4,500원</div>
+        </div>
+      </div>
+      <div class="cta-wrap">
+        <a class="cta-link" href="menu.html" data-ko="전체 메뉴 보기 →" data-en="View Full Menu →">전체 메뉴 보기 →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="hours" id="hours">
+    <div class="wrap">
+      <span class="eyebrow">Hours</span>
+      <h2 data-ko="영업시간" data-en="Hours">영업시간</h2>
+      <div class="time" data-ko="매일 08:00 – 21:00" data-en="Every day 08:00 – 21:00">매일 08:00 – 21:00</div>
+      <div class="closed" data-ko="매주 월요일 휴무" data-en="Closed on Mondays">매주 월요일 휴무</div>
+    </div>
+  </section>
+
+  <footer data-ko="09:30 카페 — 잠시 쉬어가세요" data-en="09:30 Cafe — Take a moment to rest">
+    09:30 카페 &mdash; 잠시 쉬어가세요
+  </footer>
+
+  <script src="theme.js"></script>
+  <script src="lang.js"></script>
+  <script src="carousel.js"></script>
+
+</body>
+</html>
